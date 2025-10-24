@@ -1,0 +1,6 @@
+BASE_URL = 'https://qa-desk.stand.praktikum-services.ru/api'
+USER_SIGNIN_URL = '/signin'
+USER_SIGNUP_URL = '/signup'
+OFFER_CREATE_URL = '/create-listing'
+OFFER_CHANGE_DATA_URL = '/update-offer'
+OFFER_DELETE_URL = '/listings'
