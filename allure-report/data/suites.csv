@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","648","Положительный кейс регистрации пользователя","tests","Fri Oct 24 18:25:22 GMT+05:00 2025","passed","Fri Oct 24 18:25:23 GMT+05:00 2025","TestCreateUser","test_register_user","",""
+"","594","Успешное удаление объявления","tests.offers","Fri Oct 24 18:25:20 GMT+05:00 2025","passed","Fri Oct 24 18:25:21 GMT+05:00 2025","TestDeleteOffer","test_delete_offer","",""
+"","670","Попытка повторной регистрации пользователя","tests","Fri Oct 24 18:25:23 GMT+05:00 2025","passed","Fri Oct 24 18:25:24 GMT+05:00 2025","TestCreateUser","test_register_user","",""
+"","5446","Попытка изменения объявления, созданного другим пользователем","tests.offers","Fri Oct 24 18:25:04 GMT+05:00 2025","passed","Fri Oct 24 18:25:10 GMT+05:00 2025","TestChangeOffer","test_change_offer","",""
+"","775","Успешное изменение объявления","tests.offers","Fri Oct 24 18:24:59 GMT+05:00 2025","passed","Fri Oct 24 18:25:00 GMT+05:00 2025","TestChangeOffer","test_change_offer","",""
+"","972","test_create_offer_success","tests.offers","Fri Oct 24 18:25:12 GMT+05:00 2025","passed","Fri Oct 24 18:25:13 GMT+05:00 2025","TestCreateOffer","test_create_offer","",""
+"","721","Положительный кейс логина пользователя","tests","Fri Oct 24 18:25:21 GMT+05:00 2025","passed","Fri Oct 24 18:25:22 GMT+05:00 2025","TestLoginUser","test_login_user","",""
